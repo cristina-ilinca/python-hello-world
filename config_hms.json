@@ -1,0 +1,29 @@
+{
+  "clinica": {
+    "nume": "Clinica HMS 2026"
+  },
+  "pacienti": {
+    "varsta_maxima_ani": 125,
+    "lungime_minima_nume": 3,
+    "cifre_minime_telefon": 6
+  },
+  "programari": {
+    "ora_deschidere": "08:00",
+    "ultima_ora_programare": "17:00",
+    "luni_maxim_avans": 6,
+    "lungime_minima_motiv": 3,
+    "pas_minute_calendar": [0, 15, 30, 45]
+  },
+  "pdf_consultatie": {
+    "dimensiune_pagina": [595, 842],
+    "marja_stanga": 50.0,
+    "marja_dreapta": 50.0,
+    "marja_sus": 52.0,
+    "marja_jos": 52.0,
+    "marime_titlu": 16,
+    "marime_subtitlu": 11,
+    "marime_sectiune": 11,
+    "marime_text": 10,
+    "marime_meta": 9
+  }
+}

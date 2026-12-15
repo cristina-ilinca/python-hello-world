@@ -1,0 +1,88 @@
+{
+  "diagnostice": [
+    {
+      "cod": "I10",
+      "denumire": "Hipertensiune arterială esențială (primară)",
+      "sectie": "Cardiologie"
+    },
+    {
+      "cod": "I20.9",
+      "denumire": "Angină pectorală, nespecificată",
+      "sectie": "Cardiologie"
+    },
+    {
+      "cod": "J06.9",
+      "denumire": "Infecție acută a căilor respiratorii superioare",
+      "sectie": "Medicina Interna"
+    },
+    {
+      "cod": "K29.7",
+      "denumire": "Gastrită, nespecificată",
+      "sectie": "Medicina Interna"
+    },
+    {
+      "cod": "L20.9",
+      "denumire": "Dermatită atopică, nespecificată",
+      "sectie": "Dermatologie"
+    },
+    {
+      "cod": "G43.9",
+      "denumire": "Migrenă, nespecificată",
+      "sectie": "Neurologie"
+    },
+    {
+      "cod": "M54.5",
+      "denumire": "Dureri lombare joase",
+      "sectie": "Ortopedie"
+    },
+    {
+      "cod": "J00",
+      "denumire": "Rinofaringită acută (guturai)",
+      "sectie": "Pediatrie"
+    }
+  ],
+  "medicamente": [
+    {
+      "cod": "MED-001",
+      "denumire": "Ramipril 5 mg comprimate",
+      "forma": "Comprimate",
+      "concentratie": "5 mg"
+    },
+    {
+      "cod": "MED-002",
+      "denumire": "Bisoprolol 5 mg comprimate filmate",
+      "forma": "Comprimate filmate",
+      "concentratie": "5 mg"
+    },
+    {
+      "cod": "MED-003",
+      "denumire": "Paracetamol 500 mg comprimate",
+      "forma": "Comprimate",
+      "concentratie": "500 mg"
+    },
+    {
+      "cod": "MED-004",
+      "denumire": "Ibuprofen 400 mg comprimate filmate",
+      "forma": "Comprimate filmate",
+      "concentratie": "400 mg"
+    },
+    {
+      "cod": "MED-005",
+      "denumire": "Omeprazol 20 mg capsule gastrorezistente",
+      "forma": "Capsule",
+      "concentratie": "20 mg"
+    },
+    {
+      "cod": "MED-006",
+      "denumire": "Hidrocortizon butirat 0,1% cremă",
+      "forma": "Cremă",
+      "concentratie": "0,1%"
+    },
+    {
+      "cod": "MED-007",
+      "denumire": "Sumatriptan 50 mg comprimate filmate",
+      "forma": "Comprimate filmate",
+      "concentratie": "50 mg"
+    }
+  ]
+}

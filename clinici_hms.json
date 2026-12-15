@@ -1,0 +1,247 @@
+{
+  "pacienti": [
+    {
+      "id": 1,
+      "nume_familie": "PACIENT",
+      "nume_prenume": "Nou",
+      "nume_mijloc": "Nou",
+      "nume_complet": "PACIENT Nou Nou",
+      "telefon": "0123123123",
+      "data_nasterii": "2000-12-12",
+      "gen": "",
+      "data_inregistrare": "2026-11-25 18:51"
+    },
+    {
+      "id": 2,
+      "nume_familie": "POPESCU",
+      "nume_prenume": "Vasile",
+      "nume_mijloc": "",
+      "nume_complet": "POPESCU Vasile",
+      "telefon": "0723111222333",
+      "data_nasterii": "1988-12-12",
+      "gen": "M",
+      "data_inregistrare": "2026-11-26 19:15"
+    },
+    {
+      "id": 3,
+      "nume_familie": "GEN",
+      "nume_prenume": "Gen",
+      "nume_mijloc": "",
+      "nume_complet": "GEN Gen",
+      "telefon": "123123",
+      "data_nasterii": "2012-30-30",
+      "gen": "M",
+      "data_inregistrare": "2026-11-26 19:19"
+    },
+    {
+      "id": 4,
+      "nume_familie": "PRIM",
+      "nume_prenume": "Prenume",
+      "nume_mijloc": "",
+      "nume_complet": "PRIM Prenume",
+      "telefon": "0123123",
+      "data_nasterii": "2012-11-11",
+      "gen": "X",
+      "data_inregistrare": "2026-11-26 19:21"
+    },
+    {
+      "id": 5,
+      "nume_familie": "IONESCU",
+      "nume_prenume": "Marius",
+      "nume_mijloc": "",
+      "nume_complet": "IONESCU Marius",
+      "telefon": "121212",
+      "data_nasterii": "2011-11-11",
+      "gen": "M",
+      "data_inregistrare": "2026-11-26 19:46"
+    },
+    {
+      "id": 6,
+      "nume_familie": "NUME",
+      "nume_prenume": "Prenume",
+      "nume_mijloc": "Mijloc",
+      "nume_complet": "NUME Prenume Mijloc",
+      "telefon": "121212",
+      "data_nasterii": "2012-12-12",
+      "gen": "F",
+      "data_inregistrare": "2026-11-26 19:47"
+    },
+    {
+      "id": 7,
+      "nume_familie": "POPA",
+      "nume_prenume": "Ioan",
+      "nume_mijloc": "",
+      "nume_complet": "POPA Ioan",
+      "telefon": "121234",
+      "data_nasterii": "1990-12-12",
+      "gen": "M",
+      "data_inregistrare": "2026-11-27 16:39"
+    },
+    {
+      "id": 8,
+      "nume_familie": "DECALUS",
+      "nume_prenume": "Maria",
+      "nume_mijloc": "",
+      "nume_complet": "DECALUS Maria",
+      "telefon": "12121212",
+      "data_nasterii": "2000-12-12",
+      "gen": "F",
+      "data_inregistrare": "2026-11-27 17:50"
+    },
+    {
+      "id": 9,
+      "nume_familie": "IONESCU",
+      "nume_prenume": "Ana",
+      "nume_mijloc": "",
+      "nume_complet": "IONESCU Ana",
+      "telefon": "12121212",
+      "data_nasterii": "2025-12-12",
+      "gen": "M",
+      "data_inregistrare": "2026-12-03 21:37"
+    },
+    {
+      "id": 10,
+      "nume_familie": "MANEA",
+      "nume_prenume": "Cordelia",
+      "nume_mijloc": "",
+      "nume_complet": "MANEA Cordelia",
+      "telefon": "121212",
+      "data_nasterii": "2025-12-12",
+      "gen": "F",
+      "data_inregistrare": "2026-12-03 21:41"
+    },
+    {
+      "id": 11,
+      "nume_familie": "MIHNEA",
+      "nume_prenume": "Bogdan",
+      "nume_mijloc": "",
+      "nume_complet": "MIHNEA Bogdan",
+      "telefon": "121212",
+      "data_nasterii": "2020-12-12",
+      "gen": "M",
+      "data_inregistrare": "2026-12-04 17:46"
+    },
+    {
+      "id": 12,
+      "nume_familie": "PACIENT",
+      "nume_prenume": "Noua",
+      "nume_mijloc": "",
+      "nume_complet": "PACIENT Noua",
+      "telefon": "12121212",
+      "data_nasterii": "2012-12-12",
+      "gen": "M",
+      "data_inregistrare": "2026-12-07 17:19"
+    },
+    {
+      "id": 13,
+      "nume_familie": "PRALEA",
+      "nume_prenume": "Marius",
+      "nume_mijloc": "",
+      "nume_complet": "PRALEA Marius",
+      "telefon": "212131313",
+      "data_nasterii": "1996-12-26",
+      "gen": "M",
+      "data_inregistrare": "2026-12-11 17:42"
+    }
+  ],
+  "programari": [
+    {
+      "id": 1,
+      "pacient_id": 4,
+      "sectie": "Ortopedie",
+      "data_ora": "2026-12-12 09:00",
+      "motiv": "motiv",
+      "status": "Anulată"
+    },
+    {
+      "id": 2,
+      "pacient_id": 7,
+      "sectie": "Pediatrie",
+      "data_ora": "2027-12-12 08:30",
+      "motiv": "motiv pediatrie",
+      "status": "Finalizată"
+    },
+    {
+      "id": 3,
+      "pacient_id": 8,
+      "sectie": "Neurologie",
+      "data_ora": "2026-12-12 08:00",
+      "motiv": "motiv neuro",
+      "status": "Finalizată"
+    },
+    {
+      "id": 4,
+      "pacient_id": 10,
+      "sectie": "Cardiologie",
+      "data_ora": "2027-02-02 10:00",
+      "motiv": "motiv",
+      "status": "Reprogramată"
+    },
+    {
+      "id": 5,
+      "pacient_id": 11,
+      "sectie": "Cardiologie",
+      "data_ora": "2026-12-13 12:12",
+      "motiv": "oarecare",
+      "status": "Reprogramată"
+    }
+  ],
+  "consultatii": [
+    {
+      "id": 1,
+      "programare_id": 2,
+      "pacient_id": 7,
+      "sectie": "Pediatrie",
+      "data_ora_consultatie": "2026-12-08 21:41",
+      "simptome": "trecut medical inregistrat\nsimptomele sunt: durere de cap zona frontala, durere lombara",
+      "diagnostic": "[I20.9] Angină pectorală, nespecificată",
+      "recomandari": "• [MED-003] Paracetamol 500 mg comprimate (3/zi)\nceai de sunatoare zilnic, dimineata si seara\nsirop de miere cu lamaie dimineata\nmedicamente de luat de 3 ori pe zi: sanbjhsabfhas",
+      "finalizata": true,
+      "cod_diagnostic": "I20.9",
+      "medicamente_prescrise": [
+        {
+          "cod": "MED-003",
+          "denumire": "Paracetamol 500 mg comprimate",
+          "dozaj": "3/zi"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "programare_id": 3,
+      "pacient_id": 8,
+      "sectie": "Neurologie",
+      "data_ora_consultatie": "2026-12-08 18:59",
+      "simptome": "",
+      "cod_diagnostic": "G43.9",
+      "diagnostic": "[G43.9] Migrenă, nespecificată",
+      "medicamente_prescrise": [
+        {
+          "cod": "MED-002",
+          "denumire": "Bisoprolol 5 mg comprimate filmate",
+          "dozaj": "3 / zi"
+        },
+        {
+          "cod": "MED-006",
+          "denumire": "Hidrocortizon butirat 0,1% cremă",
+          "dozaj": "la nevoie"
+        }
+      ],
+      "recomandari": "• [MED-002] Bisoprolol 5 mg comprimate filmate (3 / zi)\n• [MED-006] Hidrocortizon butirat 0,1% cremă (la nevoie)",
+      "finalizata": true
+    },
+    {
+      "id": 3,
+      "programare_id": 5,
+      "pacient_id": 11,
+      "sectie": "Cardiologie",
+      "data_ora_consultatie": "2026-12-09 18:09",
+      "simptome": "",
+      "cod_diagnostic": "K29.7",
+      "diagnostic": "[K29.7] Gastrită, nespecificată",
+      "medicamente_prescrise": [],
+      "recomandari": "",
+      "finalizata": false
+    }
+  ]
+}
