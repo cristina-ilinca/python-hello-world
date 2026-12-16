@@ -1496,7 +1496,7 @@ def construieste_text_fisa_pacient(
     varsta: int = calculeaza_varsta(pacient["data_nasterii"])
 
     linii: list[str] = [
-        f"Fișă pacient — {pacient['nume_complet']}",
+        f"Fișă pacient - {pacient['nume_complet']}",
         f"Nume de familie : {pacient['nume_familie']}",
         f"Prenume         : {pacient['nume_prenume']}",
         f"Nume mijloc     : {pacient['nume_mijloc'] or '-'}",
